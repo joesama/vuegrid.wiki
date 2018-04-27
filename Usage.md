@@ -1,6 +1,6 @@
 # How to use
 
-## Columns
+## Fields Columns Definition
 
 Declare field required to be display as an array. 
 
@@ -56,6 +56,7 @@ Data Source can be preload for immediate display
 		$grid->setModel($this->product->productListing($request));
 
 ```
+Data Source Currently Strict To `Illuminate\Pagination\LengthAwarePaginator` Format
 
 ## On Page Filter
 
