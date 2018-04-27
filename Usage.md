@@ -105,7 +105,7 @@ By default on page filtering are disabled. Initiate the function will automatica
 ## Build The Table
 
 ```php
-		// Pass the datagrid to view
+		// Build Vuegrid Table
 		$table = $grid->build();
 ```
 
