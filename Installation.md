@@ -40,3 +40,7 @@ Adding flexibility in usage, you need to publish all the view, config, asset. `p
 
 Next step, put  `@stack('vuegrid-css')` in your header (where you define CSS)
  & `@stack('vuegrid-js')` and in your footer (where you define JS)
+
+## Step 6 : Build Your First Vuegrid 
+
+Follow this [Guideline](https://github.com/joesama/vuegrid/wiki/Usage) To Build Your VueGrid
